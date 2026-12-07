@@ -32,9 +32,9 @@ function ExperienceSection() {
         <div className="section-heading experience-heading" data-reveal>
           <div>
             <p className="eyebrow">EXPERIENCE <span className="eyebrow-rule" /></p>
-            <h2 id="experience-title">Where I’ve<br /><em>contributed.</em></h2>
+            <h2 id="experience-title">Where I have<br /><em>contributed.</em></h2>
           </div>
-          <p className="section-intro">From resolving application issues to building interface components, I’ve worked close to both users and code.</p>
+          <p className="section-intro">From resolving application issues to building interface components, I have worked close to both users and code.</p>
         </div>
         <div className="experience-list">
           {experience.map((job, index) => (

@@ -34,13 +34,13 @@ function AboutSection() {
           <p className="eyebrow">A LITTLE ABOUT ME <span className="eyebrow-rule" /></p>
           <h2 id="about-title">Good software starts with <em>curiosity.</em></h2>
           <p className="about-lede">
-            I’m Siyamukelo, a junior developer interested in how technology can expand what people are able to do. I enjoy exploring creativity, perspective, and the details that make software useful.
+            I am Siyamukelo, a junior developer interested in how technology can expand what people are able to do. I enjoy exploring creativity, perspective, and the details that make software useful.
           </p>
           <div className="role-line">
-            <span className="role-line__label">ROLES I’VE HELD</span>
+            <span className="role-line__label">ROLES I HAVE HELD</span>
             <RoleTypewriter />
           </div>
-          <p className="personal-note"><span className="personal-note__mark">P.S.</span> Outside code, I’m probably thinking about Football Manager, rewatching Moneyball, or talking football, anime, and films.</p>
+          <p className="personal-note"><span className="personal-note__mark">P.S.</span> Outside code, I am probably thinking about Football Manager, rewatching Moneyball, or talking football, anime, and films.</p>
         </div>
       </div>
     </section>

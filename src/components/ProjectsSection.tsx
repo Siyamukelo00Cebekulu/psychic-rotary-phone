@@ -42,7 +42,7 @@ function ProjectsSection() {
       <div className="section-heading" data-reveal>
         <div>
           <p className="eyebrow">SELECTED WORK <span className="eyebrow-rule" /></p>
-          <h2 id="projects-title">Things I’ve been<br /><em>building.</em></h2>
+          <h2 id="projects-title">Things I have been<br /><em>building.</em></h2>
         </div>
         <p className="section-intro">A mix of practical tools, learning projects, and ideas built around real problems.</p>
       </div>

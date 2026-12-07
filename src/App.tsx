@@ -225,7 +225,7 @@ function App() {
           <div className="toolkit-heading" data-reveal>
             <div>
               <p className="eyebrow">MY TOOLKIT <span className="eyebrow-rule" /></p>
-              <h2 id="toolkit-title">Tools I’ve worked <em>with.</em></h2>
+              <h2 id="toolkit-title">Tools I have worked <em>with.</em></h2>
             </div>
             <p className="section-intro">A growing toolkit shaped by client needs, team projects, and hands-on practice.</p>
           </div>

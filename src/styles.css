@@ -184,6 +184,84 @@ h2 em { color: #668598; font-family: 'DM Sans', sans-serif; font-weight: 400; }
 @keyframes blink { 50% { opacity: 0; } }
 @keyframes type-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    color: #e7edf0;
+    background: #121b20;
+    --ink: #e7edf0;
+    --ink-soft: #c1d0d4;
+    --muted: #a9b9bd;
+    --paper: #121b20;
+    --blue: #1b2b32;
+    --blue-deep: #29404a;
+    --coral: #ef927b;
+    --coral-soft: #60382f;
+    --cream: #252726;
+    --line: rgba(231, 237, 240, .17);
+  }
+
+  body { color: #e7edf0; background: var(--paper); }
+  ::selection { color: #11191d; background: #f3a18d; }
+  .wordmark__stamp { border-color: rgba(231, 237, 240, .32); }
+  .main-nav > a:not(.nav-github):hover { color: #f3a18d; }
+  .nav-github { border-color: rgba(231, 237, 240, .2); background: rgba(18, 27, 32, .72); }
+  .nav-github:hover { background: #273940; }
+  .hero {
+    background-color: var(--blue);
+    background-image: repeating-linear-gradient(0deg, transparent 0, transparent 47px, rgba(197, 219, 225, .055) 48px), repeating-linear-gradient(90deg, transparent 0, transparent 47px, rgba(197, 219, 225, .055) 48px);
+  }
+  .paint-trail { mix-blend-mode: screen; opacity: .8; }
+  .eyebrow, .hero-eyebrow { color: #b7c9ce; }
+  .hero h1 span { color: #bfd8e1; }
+  .hero-copy { color: #c2d0d3; }
+  .hero-footnote { border-color: rgba(231, 237, 240, .2); color: #aabbbf; }
+  .hero-index, .art-coordinate { color: #a8c0c8; }
+  .hero-art, .art-ring { border-color: rgba(191, 216, 225, .19); }
+  .scroll-cue { color: #bdcdd0; }
+
+  .project-card { border-color: rgba(231, 237, 240, .14); }
+  .project-blue { background: #1c2c33; }
+  .project-coral { background: #332723; }
+  .project-cream { background: #292a27; }
+  .project-number, .project-category { color: #aebdc0; }
+  .project-dates { color: #9cabad; }
+  .project-card h3 { color: #edf2f2; }
+  .project-summary { color: #d0dadd; }
+  .project-detail { color: #b1c0c2; }
+  .round-link, .tag { border-color: rgba(231, 237, 240, .2); color: #d4dfe0; }
+  .round-link:hover { background: rgba(255, 255, 255, .1); }
+  .project-github-link { border-color: rgba(231, 237, 240, .18); color: #dbe5e5; }
+  .section-footnote { color: #a6b5b8; }
+  .section-footnote a { color: #d4e0e1; }
+
+  .experience-section { background-color: var(--blue); }
+  .experience-list, .experience-item { border-color: rgba(231, 237, 240, .18); }
+  .experience-marker { color: #aebfc2; }
+  .experience-marker i { background: var(--blue); }
+  .experience-company, .experience-date { color: #b7c7ca; }
+  .experience-bullets li { color: #c8d4d6; }
+
+  .skill-groups, .skill-group { border-color: var(--line); }
+  .skill-index { color: #aab8b8; }
+  .skill-group h3 { color: #c8d7d9; }
+  .skill-items span { border-color: rgba(231, 237, 240, .2); color: #d4e0e1; }
+
+  .about-section { background: #252725; }
+  .about-stamp { border-color: rgba(191, 216, 225, .36); color: #c0d0d1; }
+  .about-lede { color: #c9d4d5; }
+  .role-line { border-color: rgba(231, 237, 240, .18); }
+  .role-line__label { color: #a9b6b5; }
+  .role-typewriter { color: #c6e0e5; }
+  .personal-note { color: #b8c5c4; }
+  .personal-note__mark { color: #f0a08a; }
+
+  .contact-section { background: #0c1418; }
+  .contact-section .eyebrow { color: #b2c2c4; }
+  .contact-section h2 em { color: #c4dce2; }
+  .site-footer { background: #080f12; }
+}
+
 @media (max-width: 900px) {
   .hero { padding-inline: clamp(28px, 8vw, 72px); }
   .hero h1 { font-size: 76px; }

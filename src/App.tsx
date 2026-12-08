@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import AboutSection from './components/AboutSection';
+import BlogSection from './components/BlogSection';
 import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
 
@@ -172,6 +173,7 @@ function App() {
         <nav className={`main-nav${menuOpen ? ' main-nav--open' : ''}`} aria-label="Main navigation">
           <a href="#projects" onClick={closeMenu}>Projects</a>
           <a href="#experience" onClick={closeMenu}>Experience</a>
+          <a href="#blog" onClick={closeMenu}>Blog</a>
           <a href="#about" onClick={closeMenu}>About</a>
           <a className="nav-github" href={githubUrl} target="_blank" rel="noreferrer" onClick={closeMenu}>
             <Github size={16} aria-hidden="true" />
@@ -242,6 +244,7 @@ function App() {
           </div>
         </section>
 
+        <BlogSection />
         <AboutSection />
 
         <section className="contact-section" id="contact" aria-labelledby="contact-title">

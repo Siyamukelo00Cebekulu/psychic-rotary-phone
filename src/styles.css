@@ -142,6 +142,17 @@ h2 em { color: #668598; font-family: 'DM Sans', sans-serif; font-weight: 400; }
 .skill-items { display: flex; flex-wrap: wrap; gap: 8px; }
 .skill-items span { padding: 8px 11px; border: 1px solid rgba(34, 59, 74, .17); border-radius: 2px; color: #405b68; font-size: 11px; }
 
+.blog-section { padding-top: 117px; padding-bottom: 122px; }
+.blog-heading { margin-bottom: 48px; }
+.blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.blog-card { min-height: 360px; padding: 24px 28px 26px; border-right: 1px solid var(--line); }
+.blog-card:last-child { border-right: 0; }
+.blog-card__meta { display: flex; justify-content: space-between; color: #88979a; font: 9px var(--mono); }
+.blog-category { margin: 72px 0 15px; color: #9a654f; font: 9px var(--mono); letter-spacing: .08em; }
+.blog-card h3 { max-width: 300px; margin: 0; color: var(--ink); font: 600 23px/1.35 'Manrope', sans-serif; }
+.blog-excerpt { max-width: 300px; margin: 18px 0 30px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+.blog-card time { color: #7e8f92; font: 9px var(--mono); }
+
 .about-section { background: #f0eadf; }
 .about-inner { display: grid; grid-template-columns: .8fr 1.6fr; gap: clamp(45px, 9vw, 130px); padding-top: 111px; padding-bottom: 116px; }
 .about-stamp { display: flex; width: 154px; height: 154px; align-self: start; flex-direction: column; align-items: center; justify-content: center; gap: 10px; margin: 27px auto 0; border: 1px solid rgba(69, 99, 108, .35); border-radius: 50%; color: #617c83; font: 10px/1.6 var(--mono); text-align: center; transform: rotate(-9deg); }
@@ -235,6 +246,12 @@ h2 em { color: #668598; font-family: 'DM Sans', sans-serif; font-weight: 400; }
   .section-footnote { color: #a6b5b8; }
   .section-footnote a { color: #d4e0e1; }
 
+  .blog-grid { border-color: var(--line); }
+  .blog-card { border-color: var(--line); }
+  .blog-card__meta, .blog-card time { color: #aababb; }
+  .blog-category { color: #efa58f; }
+  .blog-excerpt { color: #b5c3c5; }
+
   .experience-section { background-color: var(--blue); }
   .experience-list, .experience-item { border-color: rgba(231, 237, 240, .18); }
   .experience-marker { color: #aebfc2; }
@@ -319,6 +336,12 @@ h2 em { color: #668598; font-family: 'DM Sans', sans-serif; font-weight: 400; }
   .skill-group h3 { font-size: 12px; }
   .skill-items { grid-column: 2; gap: 6px; }
   .skill-items span { padding: 7px 8px; font-size: 10px; }
+  .blog-section { padding-top: 82px; padding-bottom: 84px; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-card { min-height: 300px; padding: 21px 18px 23px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .blog-card:last-child { border-bottom: 0; }
+  .blog-category { margin-top: 44px; }
+  .blog-card h3 { font-size: 21px; }
   .about-inner { grid-template-columns: 1fr; gap: 30px; padding-top: 80px; padding-bottom: 82px; }
   .about-stamp { width: 112px; height: 112px; margin: 0 0 0 auto; font-size: 8px; }
   .about-copy h2 { font-size: 40px; }

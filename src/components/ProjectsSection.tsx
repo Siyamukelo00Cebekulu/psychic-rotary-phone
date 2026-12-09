@@ -1,6 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 
 const githubUrl = 'https://github.com/Siyamukelo00Cebekulu?tab=repositories';
+const paddockUrl = 'https://github.com/Siyamukelo00Cebekulu/Iliterate-umbrella-pit';
 
 const projects = [
   {
@@ -34,6 +35,18 @@ const projects = [
     tags: ['REST API', 'CRUD'],
     tone: 'project-cream',
   },
+  {
+    number: '04',
+    name: 'Paddock Master',
+    category: 'C# · .NET 8 · Motorsport Simulation',
+    summary:
+      'A deterministic, single-player motorsport management simulation for building teams, developing cars, and competing across a championship season.',
+    detail:
+      'Designed in Core, CLI, Harness, and test layers, with seeded race outcomes, JSON persistence, an interactive Spectre.Console pit wall, and SQLite-backed statistical runs.',
+    tags: ['C#', '.NET 8', 'Spectre.Console', 'SQLite', 'Deterministic simulation'],
+    tone: 'project-sage',
+    url: paddockUrl,
+  },
 ];
 
 function ProjectsSection() {
@@ -50,8 +63,8 @@ function ProjectsSection() {
         {projects.map((project) => (
           <article className={`project-card ${project.tone}`} key={project.number} data-reveal>
             <div className="project-card__top">
-              <span className="project-number">{project.number} / 03</span>
-              <a href={githubUrl} target="_blank" rel="noreferrer" aria-label={`Browse ${project.name} on GitHub`} className="round-link">
+              <span className="project-number">{project.number} / 04</span>
+              <a href={'url' in project ? project.url : githubUrl} target="_blank" rel="noreferrer" aria-label={`Browse ${project.name} on GitHub`} className="round-link">
                 <ArrowUpRight size={19} />
               </a>
             </div>
@@ -65,8 +78,8 @@ function ProjectsSection() {
             <div className="tag-list" aria-label="Technologies and topics">
               {project.tags.map((tag) => <span className="tag" key={tag}>{tag}</span>)}
             </div>
-            <a href={githubUrl} target="_blank" rel="noreferrer" className="project-github-link">
-              Browse my repositories <ArrowUpRight size={15} aria-hidden="true" />
+            <a href={'url' in project ? project.url : githubUrl} target="_blank" rel="noreferrer" className="project-github-link">
+              {'url' in project ? 'View Paddock Master on GitHub' : 'Browse my repositories'} <ArrowUpRight size={15} aria-hidden="true" />
             </a>
           </article>
         ))}

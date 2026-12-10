@@ -78,7 +78,7 @@ In the GitHub repository settings, open **Pages > Build and deployment > Source*
 
 ## Author
 
-**Siyamukelo Cebekulu**
+👤**Siyamukelo Cebekulu**
 
 - GitHub: [Siyamukelo00Cebekulu](https://github.com/Siyamukelo00Cebekulu)
 - LinkedIn: [Siyamukelo Cebekulu](https://linkedin.com/in/siyamukelo-cebekulu-939199221)

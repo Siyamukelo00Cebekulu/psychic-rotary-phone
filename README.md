@@ -1,6 +1,6 @@
 # Siyamukelo Cebekulu — Developer Portfolio
 
-A responsive personal portfolio for Siyamukelo Cebekulu, a junior software developer focused on practical applications, dependable APIs, SQL, and maintainable code.
+A responsive personal portfolio for Siyamukelo Cebekulu, a junior software developer focused on practical applications, dependable APIs, SQL, and maintainable code. 
 
 The site presents selected projects, professional experience, technical skills, a blog-style writing section, and contact details in a clean editorial design. It supports mobile navigation, reduced-motion preferences, light and dark system themes, and reveal animations.
 
